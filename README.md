@@ -11,7 +11,7 @@ sigma(X), the sum of all positive divisors of X, one per line to
 `/output/<id>.out`. With no `/input` file it reads stdin and writes
 stdout, for local testing.
 
-Method: one gcd against the primorial of the primes up to 47 tells
+Method: one gcd against the primorial of the primes up to 97 tells
 whether any small factor is present; those primes are then divided out
 with their exponents. Primality of what remains is decided by the
 deterministic seven-base Miller-Rabin test valid below 2^64, perfect

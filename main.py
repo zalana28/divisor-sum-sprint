@@ -1,7 +1,8 @@
 import os
 from math import gcd, isqrt
 
-SMALL = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47)
+SMALL = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47,
+         53, 59, 61, 67, 71, 73, 79, 83, 89, 97)
 PRIMORIAL = 1
 for _p in SMALL:
     PRIMORIAL *= _p
